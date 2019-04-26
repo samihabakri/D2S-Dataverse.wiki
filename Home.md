@@ -1,4 +1,2 @@
-
-
-Sprint #1 - completed tasks
-- what and how
+## Sprint #1 - completed tasks
+- ### Environment Setup
