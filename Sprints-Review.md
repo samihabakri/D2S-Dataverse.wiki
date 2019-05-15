@@ -9,7 +9,9 @@ This page shows in details what work has been done for each story within each sp
   - `./asadmin delete-jvm-options password'-Ddataverse.siteUrl=http\://demo.dataverse.org'`
 
 
-### [#14](https://github.com/samihabakri/D2S-Dataverse/issues/14) AAs a repository operator, I want to customize the design of the repository, so that it looks similar to other our services. 
+### [#14](https://github.com/samihabakri/D2S-Dataverse/issues/14) As a repository operator, I want to customize the design of the repository, so that it looks similar to other our services. 
 
 [Moumen Alisawe](https://github.com/samihabakri/D2S-Dataverse/issues/14)
+  in this story, I added a CSS file in that name is /src/main/webapp/resources/css/IUG_Style.css  it contains the customization for the site 
+    then declare  it in the praper position.  
 ### #2
