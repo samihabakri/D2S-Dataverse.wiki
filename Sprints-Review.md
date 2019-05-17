@@ -16,7 +16,7 @@ This page shows in details what work has been done for each story within each sp
     then declare  it in the praper position.  
 ### #2
 
-##  Sprint #3 - create several tools.
+##  Sprint #2 - create several tools.
 in this sprint, we are going to develop maDMPs tools and dealing with[Dataverse](https://dataverse.org/)  API to create Dataverse within [Dataverse](https://dataverse.org/).
 
 These tools ganna build using **PHP** scripting language.
