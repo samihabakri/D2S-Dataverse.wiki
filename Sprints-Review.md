@@ -22,16 +22,20 @@ in this sprint, we are going to develop maDMPs tools and dealing with[Dataverse]
 These tools ganna build using **PHP** scripting language.
 
 To identify these tools please  look over these stories:
-1. [maDMPs validator](https://github.com/samihabakri/D2S-Dataverse/issues/16).
-2. [Website for maDMPs](https://github.com/samihabakri/D2S-Dataverse/issues/17).
-3. [Dealing with Dataverse API ](https://github.com/samihabakri/D2S-Dataverse/issues/18).
 
+### [#16](https://github.com/samihabakri/D2S-Dataverse/issues/16) As a repository operator I want to validate maDMPs against a schema to ensure their compliance
 
-For more Details we are going to write everything in this Section:
-## Details.
- 
-### 1. [maDMPs validator](https://github.com/samihabakri/D2S-Dataverse/issues/16).
-### 2. [Website for maDMPs](https://github.com/samihabakri/D2S-Dataverse/issues/17).
+[Ahmad Alhirthani](https://github.com/samihabakri/D2S-Dataverse/issues/16) - In this task I validated maDMP against the RDA DMP Common Standard schema. In order to achieve this task I used the following tools:
+- [AJV](https://ajv.js.org/) script as a validating tool
+- PHP scripting language to implement back-end coding
 
+PS. Before starting, you must be sure from the version of AJV you are using. In this project we use [this version](https://cdnjs.cloudflare.com/ajax/libs/ajv/6.5.3/ajv.min.js). 
 
-### 3. [Dealing with Dataverse API ](https://github.com/samihabakri/D2S-Dataverse/issues/18).
+I tested it by performing these steps:
+- I created a JSON schema file based on [RDA DMP common standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/docs/index.md)
+- I used a converted maDMP from a real DMP
+- I used a web page to validate the maDMP to the schema we have
+
+### [#17](https://github.com/samihabakri/D2S-Dataverse/issues/17)
+
+### [#18](https://github.com/samihabakri/D2S-Dataverse/issues/18)
