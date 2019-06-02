@@ -35,6 +35,7 @@ I tested it by performing these steps:
 - I created a JSON schema file based on [RDA DMP common standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/docs/index.md)
 - I used a converted maDMP from a real DMP
 - I used a web page to validate the maDMP to the schema we have
+- I used Browserify which enable me to use require() function from NodeJS, since require() is not available in JavaScript
 
 ### [#17](https://github.com/samihabakri/D2S-Dataverse/issues/17) Website for maDMPs
 in this task we created a website that prompt the user to insert a JSON object URL and then the website displays the 
