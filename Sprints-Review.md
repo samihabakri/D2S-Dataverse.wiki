@@ -34,6 +34,7 @@ PS. Before starting, you must be sure from the version of AJV you are using. In 
 I tested it by performing these steps:
 - I created a JSON schema file based on [RDA DMP common standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/blob/master/docs/index.md)
 - I used a converted maDMP from a real DMP
+- I used full maDMP from testing
 - I used a web page to validate the maDMP to the schema we have
 - I used Browserify which enable me to use require() function from NodeJS, since require() is not available in JavaScript
 
