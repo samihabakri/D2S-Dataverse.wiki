@@ -41,6 +41,7 @@ I tested it by performing these steps:
 ### [#17](https://github.com/samihabakri/D2S-Dataverse/issues/17) Website for maDMPs
 in this task we created a website that prompt the user to insert a JSON object URL and then the website displays the 
 json object content in appropriate style and this task done by php scripting language .
+this website checks all the keys availability "the keys specified in RDA Common Standard" in the json object  
 Ps. all you need before starting this task is to have the json object URL copy . 
 
 
