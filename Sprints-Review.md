@@ -48,7 +48,7 @@ Ps. all you need before starting this task is to have the json object URL copy .
 for the front-end everything is okay but, for the back-end there is some problem in the Datavers API 
 there is a description on this issue    [#18](https://github.com/samihabakri/D2S-Dataverse/issues/18)
 
-### [#22](https://github.com/samihabakri/D2S-Dataverse/issues/22)Add schema.org to the website that displays maDMPs.
+### [#22] (https://github.com/samihabakri/D2S-Dataverse/issues/22)Add schema.org to the website that displays maDMPs.
 - A web page was created to load madmp, madmp is read through the php language, and its contents are displayed in a coordinated format.
 - The schema.org code has been added to the webpage that was taken from [schema.org](https://schema.org).
 - A web page was then checked through [Google tool](https://search.google.com/structured-data/testing-tool/u/0/?hl=en).
