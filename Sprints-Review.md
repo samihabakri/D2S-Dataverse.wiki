@@ -50,5 +50,6 @@ there is a description on this issue    [#18](https://github.com/samihabakri/D2S
 
 ### [#22](https://github.com/samihabakri/D2S-Dataverse/issues/22)Add schema.org to the website that displays maDMPs.
 1. A web page was created to load madmp, madmp is read through the php language, and its contents are displayed in a coordinated format.
+
 2 - The schema.org code has been added to the webpage that was taken from [schema.org](https://schema.org).
 3. A web page was then checked through [Google tool](https://search.google.com/structured-data/testing-tool/u/0/?hl=en).
